@@ -1,0 +1,32 @@
+﻿# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Rider
+.idea/
+
+# Build output
+*.pdb
+*.ilk
+*.obj
+
+# Visual Studio generated project files
+*.sln
+*.suo
+*.user
+*.sdf
+*.opensdf
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
